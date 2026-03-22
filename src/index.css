@@ -1,0 +1,132 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&display=swap');
+
+@layer base {
+  :root {
+    --background: 30 20% 97%;
+    --foreground: 0 0% 10%;
+
+    --card: 30 20% 97%;
+    --card-foreground: 0 0% 10%;
+
+    --popover: 30 20% 97%;
+    --popover-foreground: 0 0% 10%;
+
+    --primary: 25 40% 40%;
+    --primary-foreground: 30 20% 97%;
+
+    --secondary: 30 10% 90%;
+    --secondary-foreground: 0 0% 10%;
+
+    --muted: 30 10% 90%;
+    --muted-foreground: 30 5% 45%;
+
+    --accent: 45 30% 50%;
+    --accent-foreground: 0 0% 10%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 30 10% 88%;
+    --input: 30 10% 88%;
+    --ring: 25 40% 40%;
+
+    --radius: 0rem;
+
+    --sidebar-background: 30 20% 97%;
+    --sidebar-foreground: 0 0% 10%;
+    --sidebar-primary: 25 40% 40%;
+    --sidebar-primary-foreground: 30 20% 97%;
+    --sidebar-accent: 30 10% 90%;
+    --sidebar-accent-foreground: 0 0% 10%;
+    --sidebar-border: 30 10% 88%;
+    --sidebar-ring: 25 40% 40%;
+
+    /* Custom tokens */
+    --gold: 45 30% 50%;
+    --gold-foreground: 30 20% 97%;
+    --warm-black: 0 0% 10%;
+    --ivory: 30 20% 97%;
+    --sand: 30 15% 93%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Geist', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+@layer components {
+  .section-spacing {
+    @apply py-24 md:py-48;
+  }
+
+  .editorial-grid {
+    @apply grid grid-cols-1 md:grid-cols-12 gap-5 md:gap-10;
+  }
+
+  .serif-display {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    @apply font-light italic tracking-tight;
+  }
+
+  .nav-link {
+    @apply text-[10px] uppercase tracking-[0.2em] transition-opacity duration-200;
+  }
+
+  .nav-link:hover {
+    @apply opacity-60;
+  }
+
+  .caps-label {
+    @apply text-[10px] uppercase tracking-[0.15em] font-medium;
+  }
+
+  .text-link-underline {
+    @apply relative inline-block border-b border-foreground pb-1 text-[11px] tracking-[0.2em] uppercase font-medium transition-opacity duration-200;
+  }
+
+  .text-link-underline:hover {
+    @apply opacity-60;
+  }
+
+  .image-contain {
+    outline: 1px solid rgba(0,0,0,0.05);
+    outline-offset: -1px;
+  }
+
+  .card-shadow-hover {
+    transition: box-shadow 0.4s cubic-bezier(0.2, 0, 0, 1);
+  }
+
+  .card-shadow-hover:hover {
+    box-shadow: 0 10px 30px -10px rgba(0,0,0,0.04), 0 4px 6px -2px rgba(0,0,0,0.02);
+  }
+}
+
+@layer utilities {
+  .font-serif-display {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+
+  .font-sans-body {
+    font-family: 'Geist', system-ui, -apple-system, sans-serif;
+  }
+
+  .easing-quart {
+    transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
+  }
+}
